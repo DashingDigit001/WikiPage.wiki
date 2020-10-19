@@ -7,8 +7,7 @@
 [WebAPI + Cors](https://github.com/DashingDigit001/CorsPolicy.git) :  
 使用Visual Studio建立WebAPI, 並提供給網頁使用的Cors
 
-[GitHub上傳專案教學](https://github.com/DashingDigit001/GitHubTest.git) :  
-快速入門git指令上傳專案
+
 ## Advanced
 
 ## Packages
