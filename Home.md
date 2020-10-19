@@ -1,1 +1,1 @@
-Welcome to the WikiPage wiki!
+# 此為研究資源彙總，透過技術名稱連結至詳細資源。
