@@ -1,12 +1,12 @@
-語言
-## [Vue](https://github.com/DashingDigit001/WikiPage/wiki/Vue)
-## [Cocos](https://github.com/DashingDigit001/WikiPage/wiki/Cocos-Creator)
-## [Javascript](https://github.com/DashingDigit001/WikiPage/wiki/Javascript)
-## [ASP.NET Core (C#)](https://github.com/DashingDigit001/WikiPage/wiki/ASP.NET-Core-(C%23))
+## 語言
+### [Vue](https://github.com/DashingDigit001/WikiPage/wiki/Vue)
+### [Cocos](https://github.com/DashingDigit001/WikiPage/wiki/Cocos-Creator)
+### [Javascript](https://github.com/DashingDigit001/WikiPage/wiki/Javascript)
+### [ASP.NET Core (C#)](https://github.com/DashingDigit001/WikiPage/wiki/ASP.NET-Core-(C%23))
 
-工具
-## [Photoshop](https://github.com/DashingDigit001/WikiPage/wiki/Photoshop)
-## [GitHub](https://github.com/DashingDigit001/WikiPage/wiki/Github)
+## 工具
+### [Photoshop](https://github.com/DashingDigit001/WikiPage/wiki/Photoshop)
+### [GitHub](https://github.com/DashingDigit001/WikiPage/wiki/Github)
 
-觀念
-## [Design Mode - 設計模式(C#)](https://github.com/DashingDigit001/WikiPage/wiki/designmode-csharp)
+## 觀念
+### [Design Mode - 設計模式(C#)](https://github.com/DashingDigit001/WikiPage/wiki/designmode-csharp)
