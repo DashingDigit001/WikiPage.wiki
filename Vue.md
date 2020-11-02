@@ -7,5 +7,5 @@
 [Vue-Basic](https://github.com/DashingDigit001/vue-basic.git) :  
 學習操作vue的基本操作 v-if、v-on、v-bind、v-model、v-for
 
-[Vue-Fontawesome](https://github.com/DashingDigit001/font-awesome-in-vue)
+[Vue-Fontawesome](https://github.com/DashingDigit001/font-awesome-in-vue) :  
 如何在Vue中使用Font-Awesome
