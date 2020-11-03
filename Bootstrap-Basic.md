@@ -44,7 +44,7 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 這種情況下基本上只能重做，因為屬於bootstrap內的小問題。
 
-
+----
 
 ### - Row
 
@@ -54,7 +54,7 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 存在於container之中，和col之間沒有絕對的上下層關係。但是一層row下面不能在沒有col的情況下就再次建立一個row。
 
-
+----
 
 ### - Col
 
