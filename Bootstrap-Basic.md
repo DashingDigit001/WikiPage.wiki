@@ -42,7 +42,8 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 若是建立一個網站，最好都在1920*1080的環境下進行。否則在自適應或是用瀏覽器觀看網站時，右方會有個大白框。
 
-這種情況下基本上只能重做，因為屬於bootstrap內的小問題。
+這種情況下基本上只能重做，因為屬於bootstrap內的小問題。  
+
 ![](https://user-images.githubusercontent.com/70557609/97958131-93d82900-1de7-11eb-912a-31447ea4fb2f.png)
 ![](https://user-images.githubusercontent.com/70557609/97958134-95095600-1de7-11eb-9034-09bf6de76264.png)
 
