@@ -69,10 +69,10 @@
 
 
 ```markdown
-![Alt text](./img.jpg)
+![Alt text](https://user-images.githubusercontent.com/25839543/97955929-5cb34900-1de2-11eb-9bf2-62d3350269fe.jpg)
 ```
 
-![Alt text](./img.jpg)
+![Alt text](https://user-images.githubusercontent.com/25839543/97955929-5cb34900-1de2-11eb-9bf2-62d3350269fe.jpg)
 
 
 
