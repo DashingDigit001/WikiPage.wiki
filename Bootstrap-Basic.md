@@ -202,9 +202,9 @@ Margin是類似外擴效果
 
 **Class name 綁定最上方語法為：fixed-top**
 
-**Class name 綁定最下方語法為：fixed-bottom **
+**Class name 綁定最下方語法為：fixed-bottom**
 
-<font color="#f0000">任何物件基本上都能改寫此語法</font>
+**任何物件基本上都能寫上此語法**
 
 ----
 
