@@ -32,15 +32,15 @@ bootstrap studio新增專案
 
 ### - Container
 
-**說明：
+**說明：**
 
-** 顧名思義就是容器，建立於body置中，可說是建立一個網頁排版的第一步。類似設定內容的大範圍。
+顧名思義就是容器，建立於body置中，可說是建立一個網頁排版的第一步。類似設定內容的大範圍。
 
-bootstrap中的區塊功能，本身不具任何意義。但有了container才能延伸輸入row和col
+bootstrap中的區塊功能，**本身不具任何意義。但有了container才能延伸輸入row和col**
 
 container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
-若是建立一個網站，最好都在1920*1080的環境下進行。否則在自適應或是用瀏覽器觀看網站時，右方會有個大白框。
+**若是建立一個網站，最好都在1920*1080的環境下進行。否則在自適應或是用瀏覽器觀看網站時，右方會有個大白框。**
 
 這種情況下基本上只能重做，因為屬於bootstrap內的小問題。  
 
@@ -51,9 +51,9 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 ### - Row
 
-**說明：
+**說明：**
 
-** 垂直區塊，不停重複向下增加。
+** 垂直區塊，不停重複向下增加。**
 
 存在於container之中，和col之間沒有絕對的上下層關係。但是一層row下面不能在沒有col的情況下就再次建立一個row。  
 ![](https://user-images.githubusercontent.com/70557609/97958135-95a1ec80-1de7-11eb-8625-ad62b27620c6.png)
@@ -67,7 +67,7 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 水平區塊，不停重複向右增加。
 
-存在於container之中，和row之間沒有絕對的上下層關係。但是一層col下面不能在沒有row的情況下就再次建立一個col。  
+**存在於container之中，和row之間沒有絕對的上下層關係。但是一層col下面不能在沒有row的情況下就再次建立一個col。**  
 ![](https://user-images.githubusercontent.com/70557609/97958137-963a8300-1de7-11eb-8853-e70283418e98.png)
 ![](https://user-images.githubusercontent.com/70557609/97958138-963a8300-1de7-11eb-8058-25c13e2abd75.png)
 
@@ -97,11 +97,13 @@ l **說明2**：
 
 col一行內最多可以有12個，-1就是1/12，-6就是2/12，-12就是12/12滿版。基本上就是，12÷希望呈現的col數量=class name的”-x”    
 
-> **綜合運用1：**
-![](https://user-images.githubusercontent.com/70557609/97958144-99357380-1de7-11eb-86f4-a3de961edde4.png)
+> **綜合運用1：**  
+
+![](https://user-images.githubusercontent.com/70557609/97958144-99357380-1de7-11eb-86f4-a3de961edde4.png)  
+
 左邊圈起來這樣有距離分隔的兩個col (icon和文字是分別兩個col)，會需要製作出這樣的效果是為了讓縮小瀏覽器尺寸時，即使不換行也能保持一定的比例。
 
-要做出這樣的兩個col的距離差(一短一長)，**不能去調整col的width**.。
+要做出這樣的兩個col的距離差(一短一長)，**不能去調整col的width**
 
 **可以說是width和height在任何地方，能不調就不要去調。**
 
@@ -132,7 +134,7 @@ col一行內最多可以有12個，-1就是1/12，-6就是2/12，-12就是12/12�
 
 若是縮小瀏覽器時，希望此col能夠換行時  
   
-**範例：**  
+> **範例：**  
 ![](https://user-images.githubusercontent.com/70557609/97958147-9a66a080-1de7-11eb-88bf-555c425bb1bc.png)  
 在一般長幅的瀏覽器下看起來沒什麼問題，但若縮小瀏覽器大小或者以手機瀏覽網頁時，會呈現下方圖中的樣子  
 ![](https://user-images.githubusercontent.com/70557609/97958148-9aff3700-1de7-11eb-9d58-417c49bde737.png)  
@@ -315,7 +317,8 @@ Button建立好後，進行預覽點擊時，發現就算改變Background了，�
 這時候得在初始的style中Create貼上一段小語法。
 
 **.btn:focus { box-shadow: none; }**  
-![](https://user-images.githubusercontent.com/70557609/97960504-8ffad580-1dec-11eb-9979-9f45bf38c3cd.png)
+![](https://user-images.githubusercontent.com/70557609/97960504-8ffad580-1dec-11eb-9979-9f45bf38c3cd.png)  
+
 **只需Create一次，所有的button藍框都會被取消。**
 
 ----
@@ -344,24 +347,24 @@ Value輸入：<font color="#f0000">this.src="圖片位置"</font>
 
 **滑鼠移開時：**
 
-Key輸入：<font color="#f0000">onmouseleave</font>
+Key輸入：onmouseleave
 
-Value輸入：<font color="#f0000">this.src="圖片位置"</font>
+Value輸入：this.src="圖片位置"
 
 ----
 
 **image在匯入時若是有建立資料夾，可用複製路徑的方式輸入位置。**  
 ![](https://user-images.githubusercontent.com/70557609/97960509-912c0280-1dec-11eb-9918-1b8565f5ce78.png)
 
-**在指定圖片上右鍵，copy path後即可貼上。 **
+**在指定圖片上右鍵，copy path後即可貼上。**
 
 ----
 
 **若是用於行動裝置上：**
 
-Key輸入：<font color="#f0000">ontouch</font>
+Key輸入：ontouch
 
-Value輸入：<font color="#f0000">this.src="圖片位置"</font>
+Value輸入：this.src="圖片位置"
 
 ----
 
