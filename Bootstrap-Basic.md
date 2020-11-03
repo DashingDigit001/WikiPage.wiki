@@ -95,22 +95,23 @@ Col-md-1 裡面的-1表示的就是十二分之一
 
 l **說明2**：
 
-col一行內最多可以有12個，-1就是1/12，-6就是2/12，-12就是12/12滿版。基本上就是，12÷希望呈現的col數量=class name的”-x”  
-**綜合運用1：**
+col一行內最多可以有12個，-1就是1/12，-6就是2/12，-12就是12/12滿版。基本上就是，12÷希望呈現的col數量=class name的”-x”    
+
+> **綜合運用1：**
 
 ![](https://user-images.githubusercontent.com/70557609/97958144-99357380-1de7-11eb-86f4-a3de961edde4.png)
 
-會需要製作出這樣的效果是為了讓縮小瀏覽器尺寸時，即使不換行也能保持一定的比例。
+左邊圈起來這樣有距離分隔的兩個col (icon和文字是分別兩個col)，會需要製作出這樣的效果是為了讓縮小瀏覽器尺寸時，即使不換行也能保持一定的比例。
 
 要做出這樣的兩個col的距離差(一短一長)，**不能去調整col的width**.。
 
-<font color="#ff0000">**可以說是width和height在任何地方，能不調就不要去調。**</font>
+**可以說是width和height在任何地方，能不調就不要去調。**
 
-因為自適應上較麻煩。
+因為自適應上較麻煩。  
+  
+![](https://user-images.githubusercontent.com/70557609/97958144-99357380-1de7-11eb-86f4-a3de961edde4.png)
 
-
-
-<font color="#FF0000">**Col的class name是可以個別分開設定的，不需要每個都用一樣的數值。**</font>
+**Col的class name是可以個別分開設定的，不需要每個都用一樣的數值。**
 
 例如icon 的 col是使用： col-md-1 col-sm-1 col-1
 
@@ -119,18 +120,28 @@ col一行內最多可以有12個，-1就是1/12，-6就是2/12，-12就是12/12�
 以上就是做出範例圖中的分別效果。
 
 
-
+  
+> **綜合運用2**  
+![](https://user-images.githubusercontent.com/70557609/97958145-99ce0a00-1de7-11eb-9dd6-65aa258a39c6.png)
 可以靈活運用col的class name強制固定住自適應時的變化，圖中效果是希望紅色字體靠左對齊，綠色字體靠右對齊，不要換行及變形。
 
-這時候兩者的class name 都修正成了：col-6 col-sm-6 col-md-6 ，再把col的文字設定靠左及靠右。
+這時候兩者的class name 都修正成了：col-6 col-sm-6 col-md-6 ，再把**col的文字設定靠左及靠右。**
 
-自適應時，文字就能保持位置不變形不換行。
-
- 
+**自適應時，文字就能保持位置不變形不換行。**
+  
 
 這樣的分別效果對於自適應很有幫助。
 
-若是縮小瀏覽器時，希望此col能夠換行時
+若是縮小瀏覽器時，希望此col能夠換行時  
+  
+**範例：**  
+![](https://user-images.githubusercontent.com/70557609/97958147-9a66a080-1de7-11eb-88bf-555c425bb1bc.png)  
+在一般長幅的瀏覽器下看起來沒什麼問題，但若縮小瀏覽器大小或者以手機瀏覽網頁時，會呈現下方圖中的樣子  
+![](https://user-images.githubusercontent.com/70557609/97958148-9aff3700-1de7-11eb-9d58-417c49bde737.png)  
+縮小後兩個col的都擠在一起。不但圖片看不清楚，文字的段落也亂七八糟的。
+這時候如果有設定col的class name，則是以下效果。  
+![](https://user-images.githubusercontent.com/70557609/97958149-9aff3700-1de7-11eb-8bc9-594eea5bdda7.png)  
+  
 
 ----
 
@@ -138,11 +149,13 @@ col一行內最多可以有12個，-1就是1/12，-6就是2/12，-12就是12/12�
 
 **說明：**
 
-假設一個row已於col之中的情況下，希望此row與此col中心點對齊。應該點擊上層的col設定，右方options使用Vertical Align的center效果。
+假設一個row已於col之中的情況下，希望此row與此col中心點對齊。應該點擊上層的col設定，右方options使用**Vertical Align的center效果。**
 
-<font color="#f0000">**一般希望指定的物件有指定效果，都是從上一層設定。**</font>
+**一般希望指定的物件有指定效果，都是從上一層設定。**
 
-也可以善用Font的置中文字效果，雖然說是Font但並**不是只有文字會居中**，假設一個col中有放置一張圖片，在此效果中圖片也是會居中對齊的。包括其他物件也通用。
+也可以善用Font的置中文字效果，雖然說是Font但並**不是只有文字會居中**，假設一個col中有放置一張圖片，在此效果中圖片也是會居中對齊的。包括其他物件也通用。  
+![](https://user-images.githubusercontent.com/70557609/97958150-9b97cd80-1de7-11eb-8cd1-e4018bbcee8c.png)  
+![](https://user-images.githubusercontent.com/70557609/97958153-9b97cd80-1de7-11eb-9757-552c32c147e6.png)
 
 ----
 
