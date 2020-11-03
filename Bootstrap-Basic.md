@@ -53,7 +53,7 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 **說明：**
 
-** 垂直區塊，不停重複向下增加。**
+**垂直區塊，不停重複向下增加。**
 
 存在於container之中，和col之間沒有絕對的上下層關係。但是一層row下面不能在沒有col的情況下就再次建立一個row。  
 ![](https://user-images.githubusercontent.com/70557609/97958135-95a1ec80-1de7-11eb-8625-ad62b27620c6.png)
