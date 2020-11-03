@@ -98,9 +98,7 @@ l **說明2**：
 col一行內最多可以有12個，-1就是1/12，-6就是2/12，-12就是12/12滿版。基本上就是，12÷希望呈現的col數量=class name的”-x”    
 
 > **綜合運用1：**
-
 ![](https://user-images.githubusercontent.com/70557609/97958144-99357380-1de7-11eb-86f4-a3de961edde4.png)
-
 左邊圈起來這樣有距離分隔的兩個col (icon和文字是分別兩個col)，會需要製作出這樣的效果是為了讓縮小瀏覽器尺寸時，即使不換行也能保持一定的比例。
 
 要做出這樣的兩個col的距離差(一短一長)，**不能去調整col的width**.。
@@ -173,13 +171,19 @@ Margin是類似外擴效果
 
  
 
-用於排版留白非常有幫助
+**用於排版留白非常有幫助**    
 
+> **範例**  
+![](https://user-images.githubusercontent.com/70557609/97960478-896c5e00-1dec-11eb-8976-458310b30973.png)  
+圖中為一個滿版container的padding調整  
+  
+  
+![](https://user-images.githubusercontent.com/70557609/97960484-8a9d8b00-1dec-11eb-9a47-2db7d562e13c.png)
+圖中為一個row的margin調整，row本身之外的物件都算是Margin的範圍，包括其父物件也算是。子物件若沒調整padding則不受影響。
+  
 
-
-row本身之外的物件都算是Margin的範圍，包括其父物件也算是。子物件若沒調整padding則不受影響。
-
-<font color="#f0000">**不論是padding或是Margin都能夠調整至負值**</font>
+**不論是padding或是Margin都能夠調整至負值**
+  
 
 ----
 
@@ -189,7 +193,8 @@ row本身之外的物件都算是Margin的範圍，包括其父物件也算是�
 
 一般而言就是最上方和最下方的區塊物件，作用和container差不多。
 
-最開始的header是不會綁定在最上方的，若是想要最上方或最下方的橫幅隨著滾輪滑動移動得自行設定class name.
+最開始的header是不會綁定在最上方的，若是想要最上方或最下方的橫幅隨著滾輪滑動移動得自行設定class name.  
+![](https://user-images.githubusercontent.com/70557609/97960487-8b362180-1dec-11eb-88f1-830a7f0bd2b9.png)
 
  
 
@@ -209,7 +214,9 @@ row本身之外的物件都算是Margin的範圍，包括其父物件也算是�
 
 Navbar的options中有內建FIX-TOP，可以在不需要自己改語法的情況下調整為綁定最上方。
 
-另外一般情況下，Bootstrap的navbar是已經寫好自適應的縮放效果的。在xs的情況下會變成清單icon的形式呈現，這個在options內也可以調整。
+另外一般情況下，Bootstrap的navbar是已經寫好自適應的縮放效果的。在xs的情況下會變成清單icon的形式呈現，這個在options內也可以調整。  
+![](https://user-images.githubusercontent.com/70557609/97960488-8bceb800-1dec-11eb-8c75-45a7832ff01e.png)  
+一般情況下都是用Navbar即可
 
 ----
 
@@ -221,14 +228,26 @@ Navbar的options中有內建FIX-TOP，可以在不需要自己改語法的情況
 
 排版上與一般container沒什麼差別，需注意的是鏈接方式。
 
-建議視情況使用modal,因為modal是bt自己的物件，如果是要製作app建議分頁做html再請程式人員鏈接。（例如錯誤提示視窗等）
+**建議視情況使用modal,因為modal是bt自己的物件，如果是要製作app建議分頁做html再請程式人員鏈接。（例如錯誤提示視窗等）**
 
-排版製作上，以完整內容為前提，其中內容功能能越簡單越好，
+排版製作上，以完整內容為前提，其中內容功能能越簡單越好。    
 
-
-
-內建就已經有分層
-
+> **範例1：**  
+![](https://user-images.githubusercontent.com/70557609/97960491-8c674e80-1dec-11eb-9b65-79ed2a01ed07.png)  
+預設最基礎之Modal的樣式  
+  
+![](https://user-images.githubusercontent.com/70557609/97960494-8cffe500-1dec-11eb-81c6-86e96cd70b63.png)  
+內建就已經有分層  
+  
+> **範例2：以下為鏈接方式之順序**  
+1. 排版後首先先輸入Modal之ID名稱，設定成功後左下方的名稱右方會出現 #ID名稱。（ID名稱可以使用“-”但不能有空格，會無法判別）  
+![](https://user-images.githubusercontent.com/70557609/97960496-8d987b80-1dec-11eb-95f6-e2015ec76e74.pngg)  
+2. 回到欲鏈接之位置(button 或 link 等)，打開options先將鏈接位置指定至 #ID名稱  
+![](https://user-images.githubusercontent.com/70557609/97960498-8e311200-1dec-11eb-9a30-75ff86388800.png)  
+3. 打開欲鏈接位置(button 或 link 等)之Attributes，在key的位置輸入：**data-toggle**  
+4. 在Value的位置輸入：**modal** （不需要指定ID名稱，因為已經有透過URL指定位置了。此步驟是用於讀取modal）  
+![](https://user-images.githubusercontent.com/70557609/97960499-8e311200-1dec-11eb-8820-9b92da023a35.png)  
+5. 完成以上步驟即可成功讀取
 ----
 
 ### **跳轉 與 鏈接**
@@ -247,7 +266,9 @@ Navbar的options中有內建FIX-TOP，可以在不需要自己改語法的情況
 
 回到可跳轉欲鏈接位置(button 或 link 等)，鏈接至跳轉區塊之 #ID名稱，即可跳轉。
 
-<font color="#f0000">**ID名稱可以使用“-”但不能有空格，會無法判別**</font>
+**ID名稱可以使用“-”但不能有空格，會無法判別**  
+![](https://user-images.githubusercontent.com/70557609/97960500-8ec9a880-1dec-11eb-8a84-816b0f309ddc.png)
+![](https://user-images.githubusercontent.com/70557609/97960501-8ec9a880-1dec-11eb-9a79-afb51fbe214e.png)
 
 ----
 
@@ -257,11 +278,11 @@ Navbar的options中有內建FIX-TOP，可以在不需要自己改語法的情況
 
 **說明：**
 
-Button中可以放入圖片(jpg/png/gif)或者icon，文字內建可輸入。
+Button中可以放入**圖片(jpg/png/gif)或者icon**，文字內建可輸入。
 
 Link不只能輸入文字，也可以將圖片建立在link之下。
 
-但其實兩者效果差不多，Link是建立鏈接，Button是能夠指定連接或者是開關效果或是登入按鈕等等。
+但其實兩者效果差不多，**Link是建立鏈接，Button是能夠指定連接或者是開關效果或是登入按鈕等等。**
 
 圖片都是建立於button或Link之下，不能將鏈接建立於圖片之下。若是想將現有圖片指定鏈接，只能靠css硬改，此做法不是很必要。只需再圖片上層建立鏈接即可。
 
@@ -279,7 +300,11 @@ Button若是建立，是能夠<font color="#f0000">滿版貼合</font>上層物�
 
 **此效果只需將Option裡的Block打開**
 
-不過不管Button上層是什麼父物件，只要將Block打開就會貼合上層，但若是<font color="#f0000">**父物件使用col會較好調整尺寸。並且自適應上效果較良好。**</font>
+不過不管Button上層是什麼父物件，只要將Block打開就會貼合上層，但若是**父物件使用col會較好調整尺寸。並且自適應上效果較良好。**  
+![](https://user-images.githubusercontent.com/70557609/97960502-8f623f00-1dec-11eb-8d45-2f10f7081793.png)  
+↑初始效果  
+![](https://user-images.githubusercontent.com/70557609/97960503-8f623f00-1dec-11eb-969d-7658aebee28a.png)  
+↑滿版效果
 
 ----
 
@@ -289,8 +314,8 @@ Button建立好後，進行預覽點擊時，發現就算改變Background了，�
 
 這時候得在初始的style中Create貼上一段小語法。
 
-<font color="#f0000">**.btn:focus { box-shadow: none; }** </font>
-
+**.btn:focus { box-shadow: none; }**  
+![](https://user-images.githubusercontent.com/70557609/97960504-8ffad580-1dec-11eb-9979-9f45bf38c3cd.png)
 **只需Create一次，所有的button藍框都會被取消。**
 
 ----
@@ -303,7 +328,9 @@ Hover於PC上瀏覽時，無非是利用滑鼠移動進行效果
 
 此效果用於button上時，可有點擊前後之效果。
 
-於pc上或行動裝置上的語法不同，但**重複輸入語法並不會衝突。**
+於pc上或行動裝置上的語法不同，但**重複輸入語法並不會衝突。**  
+![](https://user-images.githubusercontent.com/70557609/97960505-90936c00-1dec-11eb-9b77-0f575c953fbd.png)  
+![](https://user-images.githubusercontent.com/70557609/97960508-90936c00-1dec-11eb-84ac-e978de5b04c5.png)
 
 ----
 
@@ -323,7 +350,8 @@ Value輸入：<font color="#f0000">this.src="圖片位置"</font>
 
 ----
 
-**image在匯入時若是有建立資料夾，可用複製路徑的方式輸入位置。**
+**image在匯入時若是有建立資料夾，可用複製路徑的方式輸入位置。**  
+![](https://user-images.githubusercontent.com/70557609/97960509-912c0280-1dec-11eb-9918-1b8565f5ce78.png)
 
 **在指定圖片上右鍵，copy path後即可貼上。 **
 
@@ -339,7 +367,8 @@ Value輸入：<font color="#f0000">this.src="圖片位置"</font>
 
 #### Link
 
-鏈接位置都能從option中設定，**一般我們點擊一個鏈接都是在原本的頁面中跳轉，但是如果點到Target中的Blank後，點擊鏈接之後則會在新分頁開啟。**
+鏈接位置都能從option中設定，**一般我們點擊一個鏈接都是在原本的頁面中跳轉，但是如果點到Target中的Blank後，點擊鏈接之後則會在新分頁開啟。**  
+![](https://user-images.githubusercontent.com/70557609/97960510-912c0280-1dec-11eb-8021-dad01190697c.png)
 
 ----
 
@@ -349,25 +378,46 @@ Value輸入：<font color="#f0000">this.src="圖片位置"</font>
 
 ### - Box Shadow
 
-大多數物件的Option中都有Box shadow的選項
-
-
+大多數物件的Option中都有Box shadow的選項  
+![](https://user-images.githubusercontent.com/70557609/97960511-91c49900-1dec-11eb-966f-8916050805a4.png)  
 
 一般的shadow都是像下落式陰影一樣，唯一不同是能調整暈影的大小及坐標。
 
-若是將Inset打開則是有內光暈效果。
+若是將Inset打開則是有內光暈效果。  
+  
+  
+> **使用範例：**  
+![](https://user-images.githubusercontent.com/70557609/97960514-91c49900-1dec-11eb-95eb-3cfab6d0deb2.png)  
+設置在col中，將Inset打開並把col的背景色設為透明  
+  
+![](https://user-images.githubusercontent.com/70557609/97960515-925d2f80-1dec-11eb-8ce5-6d5d8c8a590a.png)  
+最常見之下落式陰影效果  
+  
+![](https://user-images.githubusercontent.com/70557609/97960516-925d2f80-1dec-11eb-9c61-8484929147ab.png)  
+反轉使用亮色，也能製造出光暈效果  
+  
+![](https://user-images.githubusercontent.com/70557609/97960517-92f5c600-1dec-11eb-9695-90b7bea0b483.png)  
+使用得當能有明確的分層效果  
+
 
 ----
 
 ### - 色彩漸層
 
-大多數物件的Option只要有Background就會有漸層效果，漸層效果基本上就是針對背景色去製作。
+大多數物件的Option只要有Background就會有漸層效果，漸層效果基本上就是針對背景色去製作。  
+![](https://user-images.githubusercontent.com/70557609/97960519-938e5c80-1dec-11eb-8f91-ec321171683a.png)  
+![](https://user-images.githubusercontent.com/70557609/97960521-938e5c80-1dec-11eb-9728-d885d9611ce3.png)  
+可以和背景圖同時出現  
+  
+![](https://user-images.githubusercontent.com/70557609/97960524-9426f300-1dec-11eb-9779-c7e693ccf958.png)  
 
-可以和背景圖同時出現
+有分為線性和圈型的漸層，和AI差不多，每個顏色內也可以調整透明度。  
+  
+![](https://user-images.githubusercontent.com/70557609/97960526-9426f300-1dec-11eb-9d4f-3c8764b32d91.png)  
 
-有分為線性和圈型的漸層，和AI差不多，每個顏色內也可以調整透明度。
-
-可以疊加多項顏色
+可以疊加多項顏色  
+  
+![](https://user-images.githubusercontent.com/70557609/97960529-94bf8980-1dec-11eb-8a82-d9051743f4bb.png)  
 
 可以使用不止一個漸層，左邊可以像圖層一樣調整順序，注意：若是上層漸層沒有調整透明度是無法看到下方的漸層。
 
@@ -377,4 +427,5 @@ Value輸入：<font color="#f0000">this.src="圖片位置"</font>
 
 在製作UI的過程中一定會需要大量用到系統色，這時候不需要個別輸入或者複製色碼等。
 
-選定一個顏色後可以善用Favorites color的功能，可以直接點選套用，保存一個顏色的同時會將他的透明度也一併儲存。
+選定一個顏色後可以善用Favorites color的功能，可以直接點選套用，保存一個顏色的同時會將他的透明度也一併儲存。  
+![](https://user-images.githubusercontent.com/70557609/97960530-94bf8980-1dec-11eb-8fd0-675cfd5a53fa.png)
