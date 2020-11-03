@@ -78,9 +78,9 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 l **說明1：**
 
-**col-md-1**，col-瀏覽器尺寸-col的數量
+**col-md-1，col-瀏覽器尺寸-col的數量**
 
-瀏覽器尺寸在bootstrap裡面分為：**XL / LG / MD / SM / XS ，**意思為在指定的瀏覽器尺寸內，我希望呈現的col的數量。(一旦數量改變，col的大小也會隨之改變，這也是種自適應效果。)
+瀏覽器尺寸在bootstrap裡面分為：**XL / LG / MD / SM / XS ，**意思為在指定的瀏覽器尺寸內，我希望呈現的col的數量。(一旦數量改變，col的大小也會隨之改變，這也是種自適應效果。)**
 
 但是現在bootsrap裡的XS，不需要另外寫上XS，只需要輸入col-數量，即是XS的效果。
 
@@ -88,7 +88,7 @@ l **說明1：**
 
 這個語法就是在分別瀏覽器大小裡面，強制col保持一定的尺寸，否則都會任由瀏覽器拉長
 
-Col-md-1 裡面的-1表示的就是十二分之一  
+**Col-md-1 裡面的-1表示的就是十二分之一**  
 ![](https://user-images.githubusercontent.com/70557609/97958143-989cdd00-1de7-11eb-8994-ab4c6824eb31.png)
 
 ---- 
