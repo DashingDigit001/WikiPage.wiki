@@ -55,7 +55,9 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 ** 垂直區塊，不停重複向下增加。
 
-存在於container之中，和col之間沒有絕對的上下層關係。但是一層row下面不能在沒有col的情況下就再次建立一個row。
+存在於container之中，和col之間沒有絕對的上下層關係。但是一層row下面不能在沒有col的情況下就再次建立一個row。  
+![](https://user-images.githubusercontent.com/70557609/97958135-95a1ec80-1de7-11eb-8625-ad62b27620c6.png)
+![](https://user-images.githubusercontent.com/70557609/97958136-95a1ec80-1de7-11eb-88b8-94ee213e1858.png)
 
 ----
 
@@ -65,7 +67,10 @@ container-fluid是強制滿版，可於bootstrap右方的options中打開。
 
 水平區塊，不停重複向右增加。
 
-存在於container之中，和row之間沒有絕對的上下層關係。但是一層col下面不能在沒有row的情況下就再次建立一個col。
+存在於container之中，和row之間沒有絕對的上下層關係。但是一層col下面不能在沒有row的情況下就再次建立一個col。  
+![](https://user-images.githubusercontent.com/70557609/97958137-963a8300-1de7-11eb-8853-e70283418e98.png)
+![](https://user-images.githubusercontent.com/70557609/97958138-963a8300-1de7-11eb-8058-25c13e2abd75.png)
+
 
 ----
 
@@ -83,7 +88,8 @@ l **說明1：**
 
 這個語法就是在分別瀏覽器大小裡面，強制col保持一定的尺寸，否則都會任由瀏覽器拉長
 
-Col-md-1 裡面的-1表示的就是十二分之一
+Col-md-1 裡面的-1表示的就是十二分之一  
+![](https://user-images.githubusercontent.com/70557609/97958143-989cdd00-1de7-11eb-8994-ab4c6824eb31.png)
 
 ---- 
 
