@@ -4,9 +4,11 @@
 [WebAPI + EF Core(MySQL)](https://github.com/DashingDigit001/EF-WEBAPI) :  
 使用Visual Studio建立WebAPI, 並用EntityFramework Core以Code First的方式建立Database與CRUD
 
+[WebAPI + EF Core(SqlServer)](https://github.com/DashingDigit001/EF-WEBAPI-SqlServer.git) :  
+使用Visual Studio建立WebAPI, 並用EntityFramework Core以Code First的方式建立Database與CRUD
+
 [WebAPI + Cors](https://github.com/DashingDigit001/CorsPolicy.git) :  
 使用Visual Studio建立WebAPI, 並提供給網頁使用的Cors
-
 
 ## Advanced
 
