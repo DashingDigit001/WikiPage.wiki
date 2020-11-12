@@ -10,6 +10,10 @@
 [WebAPI + Cors](https://github.com/DashingDigit001/CorsPolicy.git) :  
 使用Visual Studio建立WebAPI, 並提供給網頁使用的Cors
 
+[NlogDemo](https://github.com/DashingDigit001/NlogDemo.git) :  
+在API中注入Nlog，以得到錯誤訊息
+
+
 ## Advanced
 
 ## Packages
