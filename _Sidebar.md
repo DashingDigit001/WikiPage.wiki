@@ -8,6 +8,7 @@
 ## 工具
 ### [Photoshop](https://github.com/DashingDigit001/WikiPage/wiki/Photoshop)
 ### [GitHub](https://github.com/DashingDigit001/WikiPage/wiki/Github)
+### [SQL Server](https://github.com/DashingDigit001/WikiPage/wiki/Github)
 
 ## 框架
 ### [Bootstrap](https://github.com/DashingDigit001/WikiPage/wiki/Bootstrap)
