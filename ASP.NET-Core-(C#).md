@@ -13,6 +13,8 @@
 [NlogDemo](https://github.com/DashingDigit001/NlogDemo.git) :  
 在API中注入Nlog，以得到錯誤訊息
 
+[LinqAdvance](https://github.com/DashingDigit001/LinqAdvance.git) :  
+Linq基本指令
 
 ## Advanced
 
