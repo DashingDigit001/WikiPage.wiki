@@ -16,6 +16,9 @@
 [LinqAdvance](https://github.com/DashingDigit001/LinqAdvance.git) :  
 Linq基本指令
 
+[MiddlewareAndDI](https://github.com/DashingDigit001/MiddlewareAndDI.git) :  
+Middleware及Denpendency Injection 介紹
+
 ## Advanced
 
 ## Packages
