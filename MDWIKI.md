@@ -6,7 +6,7 @@
 
 ### 主旨 :
 
-如何在內網中建立可共享的Wikipedia
+如何在內網IIS中建立可共享的Wikipedia
 
 [參考網址](http://dynalon.github.io/mdwiki/#!index.md)
 
