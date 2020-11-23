@@ -10,6 +10,9 @@
 [Vue-Fontawesome](https://github.com/DashingDigit001/font-awesome-in-vue) :  
 如何在Vue中使用Font-Awesome
 
+[Vue-Vuex](https://github.com/DashingDigit001/Vuex.git) :  
+學習使用Vuex
+
 ## Packages
 [Vue Wheel](https://github.com/DashingDigit001/Vue-Wheel)
 建立類似iOS的滾輪選單
