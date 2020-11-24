@@ -13,6 +13,9 @@
 [Vue-Vuex](https://github.com/DashingDigit001/Vuex.git) :  
 學習使用Vuex
 
+[Vue-Router](https://github.com/DashingDigit001/VueRouter.git) :  
+如何使用Vue Router
+
 ## Packages
 [Vue Wheel](https://github.com/DashingDigit001/Vue-Wheel)
 建立類似iOS的滾輪選單
