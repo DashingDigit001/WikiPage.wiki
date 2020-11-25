@@ -1,7 +1,8 @@
 # 此為Javascript資源彙總
 
 ## Basic
-
+[NodeJSHelloWorld](https://github.com/DashingDigit001/NodeJSHelloWorld.git) :  
+NodeJSHelloWorld及Package.json介紹
 ## Advanced
 
 ## Packages
