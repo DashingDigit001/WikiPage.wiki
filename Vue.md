@@ -16,6 +16,9 @@
 [Vue-Router](https://github.com/DashingDigit001/VueRouter.git) :  
 如何使用Vue Router
 
+[VueAxios](https://github.com/DashingDigit001/VueAxios.git) :  
+如何使用VueAxios
+
 ## Packages
 [Vue Wheel](https://github.com/DashingDigit001/Vue-Wheel)
 建立類似iOS的滾輪選單
