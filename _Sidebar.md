@@ -1,6 +1,7 @@
 ## 語言
 ### [Vue](https://github.com/DashingDigit001/WikiPage/wiki/Vue)
 ### [Javascript](https://github.com/DashingDigit001/WikiPage/wiki/Javascript)
+### [Typescript](https://github.com/DashingDigit001/WikiPage/wiki/Typescript)
 ### [ASP.NET Core (C#)](https://github.com/DashingDigit001/WikiPage/wiki/ASP.NET-Core-(C%23))
 ### [Markdown](https://github.com/DashingDigit001/WikiPage/wiki/Markdown)
 
