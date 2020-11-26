@@ -1,6 +1,5 @@
 ## 語言
 ### [Vue](https://github.com/DashingDigit001/WikiPage/wiki/Vue)
-### [Cocos](https://github.com/DashingDigit001/WikiPage/wiki/Cocos-Creator)
 ### [Javascript](https://github.com/DashingDigit001/WikiPage/wiki/Javascript)
 ### [ASP.NET Core (C#)](https://github.com/DashingDigit001/WikiPage/wiki/ASP.NET-Core-(C%23))
 ### [Markdown](https://github.com/DashingDigit001/WikiPage/wiki/Markdown)
@@ -10,6 +9,8 @@
 ### [GitHub](https://github.com/DashingDigit001/WikiPage/wiki/Github)
 ### [SQL Server](https://github.com/DashingDigit001/WikiPage/wiki/SQLSERVER)
 ### [MDWIKI](https://github.com/DashingDigit001/WikiPage/wiki/MDWIKI)
+### [Cocos](https://github.com/DashingDigit001/WikiPage/wiki/Cocos-Creator)
+
 
 ## 框架
 ### [Bootstrap](https://github.com/DashingDigit001/WikiPage/wiki/Bootstrap)
