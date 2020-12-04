@@ -19,7 +19,7 @@ Linq基本指令
 [MiddlewareAndDI](https://github.com/DashingDigit001/MiddlewareAndDI.git) :  
 Middleware及Denpendency Injection 介紹
 
-[MiddlewareAndDI](https://github.com/DashingDigit001/Async-Sync.git) :  
+[Async/Sync](https://github.com/DashingDigit001/Async-Sync.git) :  
 同步程式、非同步程式及非同步併發介紹
 
 ## Advanced
