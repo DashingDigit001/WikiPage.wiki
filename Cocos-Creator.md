@@ -16,3 +16,5 @@ Cocos基本操作
 [Cocos-Wheel](https://github.com/DashingDigit001/Cocos-Wheel.git) :  
 如何使用滾輪的功能
 
+[Cocos-Spine](https://github.com/DashingDigit001/Cocos-spine.git) :  
+在Cocos專案加入Spine動畫
