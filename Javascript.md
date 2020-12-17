@@ -3,6 +3,10 @@
 ## Basic
 [NodeJSHelloWorld](https://github.com/DashingDigit001/NodeJSHelloWorld.git) :  
 NodeJSHelloWorld及Package.json介紹
+
+[JQueryBasic](https://github.com/DashingDigit001/JQueryBasic.git) :  
+JQuery基本指令
+
 ## Advanced
 
 ## Packages
