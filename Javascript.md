@@ -10,6 +10,9 @@ JQuery基本指令
 [gsap Core](https://github.com/DashingDigit001/gsapBasic.git) :  
 gsap Core指令
 
+[SpinePlayer](https://github.com/DashingDigit001/SpinePlayer.git) :  
+HTML加入Spine Player 
+
 ## Advanced
 
 ## Packages
