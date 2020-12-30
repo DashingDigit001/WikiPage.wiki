@@ -6,7 +6,7 @@ NodeJSHelloWorld及Package.json介紹
 
 [JQueryBasic](https://github.com/DashingDigit001/JQueryBasic.git) :  
 JQuery基本指令
-
+### GSAP 動畫
 [gsap Core](https://github.com/DashingDigit001/gsapBasic.git) :  
 gsap Core指令
 
