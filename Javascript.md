@@ -10,8 +10,6 @@ JQuery基本指令
 [gsap Core](https://github.com/DashingDigit001/gsapBasic.git) :  
 gsap Core指令
 
-[SpinePlayer](https://github.com/DashingDigit001/SpinePlayer.git) :  
-HTML加入Spine Player 
 
 ## Advanced
 
@@ -19,4 +17,9 @@ HTML加入Spine Player
 [flag-waiter](https://github.com/DashingDigit001/flag-waiter.git) :  
 async等待器, 用於程式碼流程的簡單優化
 
+[SpinePlayer](https://github.com/DashingDigit001/SpinePlayer.git) :  
+HTML加入Spine Player 
+
+
 ## Examples
+
