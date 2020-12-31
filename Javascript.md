@@ -25,3 +25,6 @@ HTML加入Spine Player
 [gsap Core](https://github.com/DashingDigit001/gsapBasic.git) :  
 gsap Core指令
 
+[gsap Core](https://github.com/DashingDigit001/DashingHomepage-Animations.git) :  
+官網 gsap 動畫 demo
+
