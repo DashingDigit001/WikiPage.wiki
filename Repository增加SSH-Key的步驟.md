@@ -1,5 +1,5 @@
 1. 進入bash
-2. 輸入```ssh-keygen -t rsa -b 4096 -C "<Github帳號>@gmail.com"```
+2. 輸入```ssh-keygen -t rsa -b 4096 -C "<Github帳號>@gmail.com"```  
 (如果此電腦被人使用，則需要進一步passphrase的保護，如不需要跳過此步驟)
 
 3. 到預設位置取得id_rsa.pub (e.g. C:\Users\<當前使用者>\.ssh)
