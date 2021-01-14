@@ -8,3 +8,6 @@
 
 - 如果是第一次使用SSH，要在bash中輸入
 ssh-keyscan github.com >> ~/.ssh/known_hosts
+
+## 目的
+2021/8 後無法使用帳號密碼來進行倉庫的push和pull, 必須使用SSH Key進行身分驗證。
