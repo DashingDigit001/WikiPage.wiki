@@ -3,6 +3,7 @@
 ### [Javascript](https://github.com/DashingDigit001/WikiPage/wiki/Javascript)
 ### [Typescript](https://github.com/DashingDigit001/WikiPage/wiki/Typescript)
 ### [ASP.NET Core (C#)](https://github.com/DashingDigit001/WikiPage/wiki/ASP.NET-Core-(C%23))
+### [Python](https://github.com/DashingDigit001/WikiPage/wiki/Python)
 ### [Markdown](https://github.com/DashingDigit001/WikiPage/wiki/Markdown)
 
 ## 工具
