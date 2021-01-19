@@ -25,3 +25,6 @@
 ## Packages
 [Vue Wheel](https://github.com/DashingDigit001/Vue-Wheel)
 建立類似iOS的滾輪選單
+
+[Vue Firebase](https://github.com/DashingDigit001/Vue-Firebase)
+在Vue中使用firebase的範例
