@@ -27,4 +27,4 @@
 建立類似iOS的滾輪選單
 
 [Vue Firebase](https://github.com/DashingDigit001/Vue-Firebase)
-在Vue中使用firebase的範例
+在Vue中使用firebase的各種範例, 主範例為RTDB
