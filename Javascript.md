@@ -20,7 +20,7 @@ HTML加入Spine Player
 
 
 ## Examples
-[gsap](https://github.com/DashingDigit001/gsap-playground) :  
+[playground](https://github.com/DashingDigit001/gsap-playground) :  
 內建gsap、Bootstrap4的playground
 
 ## GSAP 動畫
