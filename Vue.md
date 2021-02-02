@@ -19,7 +19,7 @@
 [VueAxios](https://github.com/DashingDigit001/VueAxios.git) :  
 如何使用VueAxios
 
-[Vue-gsao](https://github.com/DashingDigit001/vue-gsap.git) :  
+[Vue-gsap](https://github.com/DashingDigit001/vue-gsap.git) :  
 如何在vue中匯入gsap
 
 ## Packages
