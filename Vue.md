@@ -23,7 +23,7 @@
 如何在vue中匯入gsap
 
 ## Playground
-[VuePlayground](git@github.com:DashingDigit001/vue-playground.git) :  
+[VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
 - main:如何在vue中使用isotope
 
 ## Packages
