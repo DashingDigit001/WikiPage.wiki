@@ -22,6 +22,9 @@ Middleware及Denpendency Injection 介紹
 [Async/Sync](https://github.com/DashingDigit001/Async-Sync.git) :  
 同步程式、非同步程式及非同步併發介紹
 
+[Firebase-REST](https://github.com/DashingDigit001/Csharp-Firebase-REST) :  
+如何在C#中使用Firebase的REST API
+
 ## Advanced
 
 ## Packages
