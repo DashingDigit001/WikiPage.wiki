@@ -22,10 +22,12 @@
 [Vue-gsap](https://github.com/DashingDigit001/vue-gsap.git) :  
 如何在vue中匯入gsap
 
-## Playground
+## Demo
 [VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
-- main:如何在vue中使用isotope
+- main:如何在vue中使用isotope 
 
+[ShopCart](https://github.com/DashingDigit001/ShopCart-demo) :  
+- 購物車連接綠界金流
 ## Packages
 [Vue Wheel](https://github.com/DashingDigit001/Vue-Wheel) :  
 建立類似iOS的滾輪選單
