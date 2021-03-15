@@ -2,7 +2,9 @@
 
 ## Basic
 [WebAPI](https://github.com/DashingDigit001/Nodejs-WebAPI) :  
-在 Nodejs 上使用 express 製作 webAPI
+main:在 Nodejs 上使用 express 製作 webAPI
+proxy: 利用http-proxy讓不同應用程式的API共用同一個對外Port
+
 
 [Firebase](https://github.com/DashingDigit001/firebase-Nodejs) :  
 在 Nodejs 上使用 Firebase 的 Firestore 及 RTDB
