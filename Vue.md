@@ -22,7 +22,7 @@
 [Vue-gsap](https://github.com/DashingDigit001/vue-gsap.git) :  
 如何在vue中匯入gsap
 
-[Vue3-Import-CDN](https://github.com/DashingDigit001/vue-import-cdn) :
+[Vue3-Import-CDN](https://github.com/DashingDigit001/vue-import-cdn) :  
 如何在 uve 中引入 CDN
   
 ## Demo
