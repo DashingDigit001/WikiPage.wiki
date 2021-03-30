@@ -23,7 +23,7 @@
 如何在vue中匯入gsap
 
 [Vue3-Import-CDN](https://github.com/DashingDigit001/vue-import-cdn) :  
-如何在 uve 中引入 CDN
+如何在 vue 中引入 CDN
   
 ## Demo
 [VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
