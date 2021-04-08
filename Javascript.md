@@ -23,10 +23,12 @@ HTML加入Spine Player
 [playground](https://github.com/DashingDigit001/gsap-playground) :  
 內建gsap、Bootstrap4的playground
 
+[gsap Core - 官網範例](https://github.com/DashingDigit001/DashingHomepage-Animations.git) :  
+官網 gsap 動畫 demo
+
 ## GSAP 動畫
 [gsap Core](https://github.com/DashingDigit001/gsapBasic.git) :  
 gsap Core指令
 
-[gsap Core - 官網範例](https://github.com/DashingDigit001/DashingHomepage-Animations.git) :  
-官網 gsap 動畫 demo
+
 
