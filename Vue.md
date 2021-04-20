@@ -25,7 +25,7 @@
 [Vue3-Import-CDN](https://github.com/DashingDigit001/vue-import-cdn) :  
 如何在 vue 中引入 CDN
  
-[Vue3-Bootstrap](https://github.com/DashingDigit001/vue-bootstrap) :  
+[Vue3-Bootstrap](https://github.com/DashingDigit001/WikiPage/wiki/Bootstrap5) :  
 如何在 vue3 中引入 Bootstrap5
 ## Demo
 [VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
