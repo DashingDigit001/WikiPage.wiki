@@ -19,3 +19,5 @@ vue引入自定義字型otf、ttf字型的方法
 import './assets/font/font.css'
 ```
 在main.js、index.html、app.vue中引入font.css都可以。
+
+4 指定font-family:YSBT //注意沒有引號
