@@ -27,6 +27,10 @@
  
 [Vue3-Bootstrap](https://github.com/DashingDigit001/WikiPage/wiki/Bootstrap5) :  
 如何在 vue3 中引入 Bootstrap5
+
+[Vue3-字體引入](https://github.com/DashingDigit001/WikiPage/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8Vue%E4%B8%AD%E5%BC%95%E5%85%A5otf%E3%80%81ttf%E5%AD%97%E9%AB%94) :  
+如何在 vue3 中引入 otf、ttf字體
+
 ## Demo
 [VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
 - main:如何在vue中使用isotope 
