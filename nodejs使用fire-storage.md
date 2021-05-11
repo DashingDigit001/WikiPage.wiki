@@ -1,5 +1,5 @@
 1. 安裝firebase-admin
-
+2. firebase console -> 左上角齒輪 -> 專案設定 -> 服務帳戶 -> 產生新的私密金鑰 -> 取名sakey.json
 ```javascript
 var admin = require("firebase-admin");
 var serviceAccount = require("path/to/serviceAccountKey.json");
