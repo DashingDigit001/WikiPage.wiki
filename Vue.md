@@ -37,6 +37,9 @@
 
 [ShopCart](https://github.com/DashingDigit001/ShopCart-demo) :  
 - 購物車連接綠界金流
+
+[LandingPage](https://github.com/DashingDigit001/landing-page-template) :  
+- LandingPage的Vu3模板專案 
 ## Packages
 [Vue Wheel](https://github.com/DashingDigit001/Vue-Wheel) :  
 建立類似iOS的滾輪選單
