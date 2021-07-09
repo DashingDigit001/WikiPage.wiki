@@ -1,0 +1,1 @@
+使用 Vue cli 創建專案時，記得選取 Sass-loader 即可在 Vue 中使用 Sass
