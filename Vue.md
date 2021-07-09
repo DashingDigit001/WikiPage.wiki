@@ -31,8 +31,7 @@
 [Vue3-字體引入](https://github.com/DashingDigit001/WikiPage/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8Vue%E4%B8%AD%E5%BC%95%E5%85%A5otf%E3%80%81ttf%E5%AD%97%E9%AB%94) :  
 如何在 vue3 中引入 otf、ttf字體
 
-[Vue3-Sass]
-(https://github.com/DashingDigit001/WikiPage/wiki/Vue-Sass) :  
+[Vue3-Sass](https://github.com/DashingDigit001/WikiPage/wiki/Vue-Sass) :  
 如何在 vue 中使用 Sass
 
 ## Demo
