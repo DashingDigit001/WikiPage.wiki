@@ -4,6 +4,6 @@
 
 ## Advanced
 [Sass](https://github.com/DashingDigit001/SassBasic) :  
-如何建置最小可行性專案
+Sass 基礎用法
 
 ## Demo
