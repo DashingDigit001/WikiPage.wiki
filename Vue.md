@@ -34,6 +34,10 @@
 [Vue3-Sass](https://github.com/DashingDigit001/WikiPage/wiki/Vue-Sass) :  
 如何在 vue 中使用 Sass
 
+[Vue3-Sass](https://github.com/DashingDigit001/vue3-composition-api) :  
+Vue3-composition-api
+
+
 ## Demo
 [VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
 - main:如何在vue中使用isotope 
