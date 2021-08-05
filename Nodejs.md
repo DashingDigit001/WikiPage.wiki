@@ -7,10 +7,10 @@ proxy: 利用http-proxy讓不同應用程式的API共用同一個對外Port
 
 
 [Firebase](https://github.com/DashingDigit001/firebase-Nodejs) :  
-在 Nodejs 上使用 Firebase 的 Firestore 及 RTDB
+在 Nodejs 上使用 Firebase 的 Firestore 及 RTDB說明
 
 [Firebase](https://github.com/DashingDigit001/WikiPage/wiki/nodejs%E4%BD%BF%E7%94%A8fire-storage) :  
-在 Nodejs 上使用 Firebase 的 Fire storage
+在 Nodejs 上建置 Firebase 的 Fire storage 的詳細步驟
 
 ## Advanced
 ## Packages
