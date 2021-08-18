@@ -10,6 +10,9 @@ JQuery基本指令
 
 
 ## Advanced
+[Google Extension](https://github.com/DashingDigit001/WikiPage/wiki/Google-Extension) :  
+建立Google Extension的步驟
+
 
 ## Packages
 [flag-waiter](https://github.com/DashingDigit001/flag-waiter.git) :  
@@ -18,8 +21,7 @@ async等待器, 用於程式碼流程的簡單優化
 [SpinePlayer](https://github.com/DashingDigit001/SpinePlayer.git) :  
 HTML加入Spine Player 
 
-[Google Extension](https://github.com/DashingDigit001/WikiPage/wiki/Google-Extension) :  
-建立Google Extension的步驟
+
 
 ## Examples
 [playground](https://github.com/DashingDigit001/gsap-playground) :  
