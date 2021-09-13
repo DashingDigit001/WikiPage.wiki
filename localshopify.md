@@ -39,8 +39,7 @@
 8. ```powershell
    shopify theme serve
    ```
-
-   
+# 注意
 
 **如果無法theme serve
 燈出所有shopify相關帳號
