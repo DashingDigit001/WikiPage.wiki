@@ -8,6 +8,7 @@
 ### [Markdown](https://github.com/DashingDigit001/WikiPage/wiki/Markdown)
 ### [HTML](https://github.com/DashingDigit001/WikiPage/wiki/HTML)
 ### [CSS](https://github.com/DashingDigit001/WikiPage/wiki/CSS)
+### [Liquid](https://github.com/DashingDigit001/WikiPage/wiki/Liquid)
 ## 工具
 ### [Photoshop](https://github.com/DashingDigit001/WikiPage/wiki/Photoshop)
 ### [GitHub](https://github.com/DashingDigit001/WikiPage/wiki/Github)
