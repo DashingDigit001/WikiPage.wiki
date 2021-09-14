@@ -41,7 +41,9 @@
    ```
 # 注意
 
-**如果無法theme serve
+如果無法theme serve
 燈出所有shopify相關帳號
 直接用store網址/admin登入, 要跳出有二階段認證之類的才是正確的
 再透過cli登入即可
+
+如果有 VS code 有使用 prettier 請將資料夾設為 workspace ，並將prettier 設定為 disable workspace
