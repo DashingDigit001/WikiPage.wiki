@@ -1,1 +1,3 @@
-# 此為研究資源彙總，透過技術名稱連結至詳細資源。
+## Basic
+[tailwind + vue3](https://github.com/DashingDigit001/tailwind_vue3) :  
+Vue3 + Tailwind 建置步驟
