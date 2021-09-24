@@ -9,6 +9,7 @@
 ### [HTML](https://github.com/DashingDigit001/WikiPage/wiki/HTML)
 ### [CSS](https://github.com/DashingDigit001/WikiPage/wiki/CSS)
 ### [Liquid](https://github.com/DashingDigit001/WikiPage/wiki/Liquid)
+### [Tailwind](https://github.com/DashingDigit001/WikiPage/wiki/Tailwind)
 ## 工具
 ### [Photoshop](https://github.com/DashingDigit001/WikiPage/wiki/Photoshop)
 ### [GitHub](https://github.com/DashingDigit001/WikiPage/wiki/Github)
