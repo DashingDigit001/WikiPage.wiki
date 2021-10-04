@@ -17,7 +17,7 @@ proxy: 利用http-proxy讓不同應用程式的API共用同一個對外Port
 [JWT](https://github.com/DashingDigit001/JWT-basic) :  
 如何進行JWT驗證
 
-[JWT](https://github.com/DashingDigit001/jwt-implement) :  
+[JWT-Implement](https://github.com/DashingDigit001/jwt-implement) :  
 JWT 實作
 
 ## Packages
