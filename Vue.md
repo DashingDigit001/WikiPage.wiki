@@ -38,7 +38,7 @@
 Vue3-composition-api
 
 ## Advance
-[Vite+Tailwind](https://github.com/DashingDigit001/Vite-init-tailwind)
+[Vite+Tailwind](https://github.com/DashingDigit001/Vite-init-tailwind) :  
 Vite init + Tailwind init
 
 ## Demo
