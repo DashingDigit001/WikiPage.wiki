@@ -41,6 +41,9 @@ Vue3-composition-api
 [Vite+Tailwind](https://github.com/DashingDigit001/Vite-init-tailwind) :  
 Vite init + Tailwind init
 
+[Vite+Phaser](https://github.com/DashingDigit001/vite-phaser) :  
+Vite init + Tailwind init
+
 ## Demo
 [VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
 - main:如何在vue中使用isotope 
