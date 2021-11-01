@@ -7,6 +7,8 @@ NodeJSHelloWorld及Package.json介紹
 [JQueryBasic](https://github.com/DashingDigit001/JQueryBasic.git) :  
 JQuery基本指令
 
+[AlpineJs](https://github.com/DashingDigit001/alpinejs-basic) :  
+AlpineJs basic
 
 
 ## Advanced
