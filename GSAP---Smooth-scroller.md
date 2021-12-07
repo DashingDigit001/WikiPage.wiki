@@ -63,4 +63,18 @@ GSAP + Smooth scrollbar
 
 - scrollTrigger markers 會導致 smooth scrollbar 出錯
 
+- scrollTrigger doesn't work ， 子元件會先產生完成後才會產生父元件，在 App.vue 內加入一個 <template> 避開這個錯誤
+```html
+<template v-if="isRootLoaded">
+      <Header />
+      <Section1 />
+      <Section2 />
+      <Section3 />
+      <Section4 />
+      <Section5 />
+      <Section6 />
+      <Footer />
+    </template>
+```
+
   
