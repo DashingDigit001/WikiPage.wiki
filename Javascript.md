@@ -36,5 +36,8 @@ HTML加入Spine Player
 [gsap Core](https://github.com/DashingDigit001/gsapBasic.git) :  
 gsap Core指令
 
+[gsap + smoothscroll](https://github.com/DashingDigit001/WikiPage/wiki/GSAP---Smooth-scroller) :  
+smoothScroll usage
+
 
 
