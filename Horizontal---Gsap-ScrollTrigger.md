@@ -1,3 +1,21 @@
+# 專案名稱 vite-init + tailwind
+
+# 簡介
+
+### 語言 : javascript
+
+### 主旨 :
+
+- vite 專案建置步驟
+- tailwind init
+
+# 快速開始
+
+## 環境建立
+
+- VS Code
+- Yarn 
+
 ### Horizontal Scroll
 
 1. ```javascript
