@@ -33,12 +33,8 @@
    const container = ref();
    onMounted(() => {
      container.value.addEventListener("wheel", (e: any) => {
-       console.log(
-         container.value.offsetLeft,
-         container.value.scrollWidth,
-         container.value.scrollLeft
-       );
-       e.preventDefault();
+       
+       e.preventDefault(); //取消原本預設的滾輪事件
        gsap.to(container.value, {
          scrollLeft: container.value.scrollLeft + e.deltaY * 2,
        });
