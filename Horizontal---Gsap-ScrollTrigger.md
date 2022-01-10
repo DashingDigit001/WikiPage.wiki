@@ -1,4 +1,4 @@
-### 水平卷軸
+### Horizontal Scroll
 
 1. ```javascript
    import { onMounted, ref } from "vue";
@@ -35,7 +35,7 @@
    ```
 
 
-### Scrolltrigger 水平卷軸
+### Scrolltrigger Horizontal Scroll
 
 1. ```javascript
    import ScrollTrigger from "gsap/ScrollTrigger";
