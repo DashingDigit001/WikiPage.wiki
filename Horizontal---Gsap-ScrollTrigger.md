@@ -52,7 +52,7 @@
      加入 overflow-scroll 即可監聽 wheel 事件。
      w-fit 設定這層 div 的寬度為其子元素的寬度總和。     
    -->
-   <div ref="container" class="h-screen overflow-scroll">
+   <div ref="container" class="overflow-scroll">
     <div class="flex w-fit">
       <div class="sec1 w-[500px] h-screen">section a</div>
       <div class="w-[500px] h-screen">section a</div>
@@ -61,7 +61,7 @@
       <div class="w-[500px] h-screen">section a</div>
       <div class="w-[500px] h-screen">section a</div>
     </div>
-  </div>
+   </div>
    ```
 
 ### Scrolltrigger Horizontal Scroll
