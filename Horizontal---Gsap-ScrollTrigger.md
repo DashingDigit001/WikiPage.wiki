@@ -1,13 +1,13 @@
-# 專案名稱 vite-init + tailwind
+# 專案名稱 Horizontal Gsap ScrollTrigger
 
 # 簡介
 
-### 語言 : javascript
+### 語言 : JavaScript
 
 ### 主旨 :
 
-- vite 專案建置步驟
-- tailwind init
+- 實作水平卷軸
+- 實作水平卷軸的 ScrollTrigger
 
 # 快速開始
 
@@ -15,6 +15,10 @@
 
 - VS Code
 - Yarn 
+
+## 專案建立
+
+- Vite 專案
 
 ### Horizontal Scroll
 
