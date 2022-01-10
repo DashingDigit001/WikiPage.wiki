@@ -50,7 +50,7 @@
 
    ```html
    <div ref="container" class="flex flex-col flex-wrap h-screen overflow-scroll">
-   	<div class="sec1 w-[500px] h-screen">section a</div>
+       <div class="sec1 w-[500px] h-screen">section a</div>
        <div class="w-[500px] h-screen">section b</div>
        <div class="w-[500px] h-screen">section c</div>
    </div>
