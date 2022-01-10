@@ -15,6 +15,8 @@ AlpineJs basic
 [Google Extension](https://github.com/DashingDigit001/WikiPage/wiki/Google-Extension) :  
 建立Google Extension的步驟
 
+[Horizontal-Gsap-ScrollTrigger](https://github.com/DashingDigit001/WikiPage/wiki/Horizontal---Gsap-ScrollTrigger) :  
+水平卷軸實作及 scrolltrigger 應用
 
 ## Packages
 [flag-waiter](https://github.com/DashingDigit001/flag-waiter.git) :  
