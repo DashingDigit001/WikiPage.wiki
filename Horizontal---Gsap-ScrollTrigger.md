@@ -43,24 +43,25 @@
    });
    ```
 
-3. 1. html 加入
+3. html 加入
 
    ```html
    <!-- 
      container 這層 div 作為scroll-container 將底下元素包起來，
      h-screen 是為了讓這層 div 固定為 100vh，不隨著子元素變化，
-     flex-col 是讓子元素垂直排序，
-     flex-wrap 是當一行不夠裝下所有子元素時就會自動換行，
      加入 overflow-scroll 即可監聽 wheel 事件。
-     每個子元素皆為 100vh，每個子元素都佔滿整個畫面，父元素的 flex-col 強制子元素垂直排序，
-     當第一個元素佔滿整個畫面後，flex-wrap 會將第二個元素往下排，
-     但是父元素的高為100vh，導致子元素會向右排序，達到我們要的水平卷軸效果。
+     w-fit 設定這層 div 的寬度為其子元素的寬度總和。     
    -->
-   <div ref="container" class="flex flex-col flex-wrap h-screen overflow-scroll">
-       <div class="sec1 w-[500px] h-screen">section a</div>
-       <div class="w-[500px] h-screen">section b</div>
-       <div class="w-[500px] h-screen">section c</div>
-   </div>
+   <div ref="container" class="h-screen overflow-scroll">
+    <div class="flex w-fit">
+      <div class="sec1 w-[500px] h-screen">section a</div>
+      <div class="w-[500px] h-screen">section a</div>
+      <div class="w-[500px] h-screen">section a</div>
+      <div class="w-[500px] h-screen">section a</div>
+      <div class="w-[500px] h-screen">section a</div>
+      <div class="w-[500px] h-screen">section a</div>
+    </div>
+  </div>
    ```
 
 ### Scrolltrigger Horizontal Scroll
