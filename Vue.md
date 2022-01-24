@@ -44,6 +44,9 @@ Vite init + Tailwind init
 [Vite+Phaser](https://github.com/DashingDigit001/vite-phaser) :  
 Vite init + Tailwind init
 
+[Vite+pixi+spine](https://github.com/DashingDigit001/vite-pixi) :  
+Vite 中加入 pixi & spine
+
 ## Demo
 [VuePlayground](https://github.com/DashingDigit001/vue-playground.git) :  
 - main:如何在vue中使用isotope 
