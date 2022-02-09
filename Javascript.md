@@ -18,14 +18,15 @@ AlpineJs basic
 [Horizontal-Gsap-ScrollTrigger](https://github.com/DashingDigit001/WikiPage/wiki/Horizontal---Gsap-ScrollTrigger) :  
 水平卷軸實作及 scrolltrigger 應用
 
+[Promise](https://github.com/DashingDigit001/WikiPage/wiki/Promise) :  
+Promise 使用及 Tip
+
 ## Packages
 [flag-waiter](https://github.com/DashingDigit001/flag-waiter.git) :  
 async等待器, 用於程式碼流程的簡單優化
 
 [SpinePlayer](https://github.com/DashingDigit001/SpinePlayer.git) :  
-HTML加入Spine Player 
-
-
+HTML加入Spine Player
 
 ## Examples
 [playground](https://github.com/DashingDigit001/gsap-playground) :  
