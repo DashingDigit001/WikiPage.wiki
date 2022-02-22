@@ -633,3 +633,5 @@ CN: "CN=Android Debug,O=Android,C=US"
 這個元件的顯示畫面是有紀錄狀態的，當 State class 的屬性更新時，畫面也會隨著 widget 狀態的改變重新 Render
 
 ### Widget 生命週期
+
+![1_9kFme2gBIl9HtYFidAZw0w](https://user-images.githubusercontent.com/70556966/155091474-6f15fe81-1d2d-4549-9325-42766549d671.jpeg)
