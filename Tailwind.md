@@ -2,7 +2,7 @@
 
 ## Basic
 
-[Tailwind Vanila HTML](https://github.com/DashingDigit001/WikiPage/wiki/localshopify) :  
+[Tailwind Vanila HTML](https://github.com/DashingDigit001/WikiPage/wiki/Tailwind-Vanila-HTML) :  
 無框架 HTML 使用 Tailwind
 
 
