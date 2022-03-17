@@ -12,6 +12,10 @@ proxy: 利用http-proxy讓不同應用程式的API共用同一個對外Port
 [Firebase](https://github.com/DashingDigit001/WikiPage/wiki/nodejs%E4%BD%BF%E7%94%A8fire-storage) :  
 在 Nodejs 上建置 Firebase 的 Fire storage 的詳細步驟
 
+[Firebase](https://github.com/DashingDigit001/export-import-firestore) :  
+使用nodejs的firebase-admin來進行Firestore的資料匯出與匯入
+
+
 ## Advanced
 
 [JWT](https://github.com/DashingDigit001/JWT-basic) :  
