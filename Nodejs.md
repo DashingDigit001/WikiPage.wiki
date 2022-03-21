@@ -15,6 +15,9 @@ proxy: 利用http-proxy讓不同應用程式的API共用同一個對外Port
 [Firebase](https://github.com/DashingDigit001/export-import-firestore) :  
 使用nodejs的firebase-admin來進行Firestore的資料匯出與匯入
 
+[PostgreSQL](https://github.com/DashingDigit001/Nodejs-prisma-postgreSQL) :  
+使用nodejs + Prisma + postgreSQL進行操作
+
 
 ## Advanced
 
