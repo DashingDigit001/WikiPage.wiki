@@ -40,7 +40,7 @@
    }
    ```
 
-9. dist中的styles.css即是產生出的結果
+9. assets 中的 tailwind-styles.css即是產生出的結果
 
 10. yarn build
 
