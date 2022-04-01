@@ -1,5 +1,6 @@
 使用情境:
 當我們需要import我們建立的主題或自定義的tailwind css到現有的專案, 我們更傾向使用pure css, 因此我們要透過tailwind的postcss的工具將我們定義好的tailwind css給export出來。
+以下用 shopify 專案示範
 
 1. 建立資料夾test-tailwind
 
@@ -11,9 +12,9 @@
 
 5. package.json加入
    "scripts": {
-    "build": "yarn tailwind -i  styles.css -o dist/styles.css",
+    "build": "yarn tailwind -i  styles.css -o assets/tailwind-styles.css",
 
-    "serve": "yarn tailwind -i  styles.css -o dist/styles.css --watch",
+    "serve": "yarn tailwind -i  styles.css -o assets/tailwind-styles.css --watch",
 
      },
 
