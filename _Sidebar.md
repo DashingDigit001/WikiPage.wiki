@@ -22,6 +22,7 @@
 ## 框架
 ### [Bootstrap](https://github.com/DashingDigit001/WikiPage/wiki/Bootstrap)
 ### [Flutter](https://github.com/DashingDigit001/WikiPage/wiki/Flutter)
+### [Nuxt](https://github.com/DashingDigit001/WikiPage/wiki/Nuxt)
 
 ## 觀念
 ### [Design Mode - 設計模式(C#)](https://github.com/DashingDigit001/WikiPage/wiki/designmode-csharp)
