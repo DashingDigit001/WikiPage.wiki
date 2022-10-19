@@ -18,6 +18,9 @@ proxy: 利用http-proxy讓不同應用程式的API共用同一個對外Port
 [PostgreSQL](https://github.com/DashingDigit001/Nodejs-prisma-postgreSQL) :  
 使用nodejs + Prisma + postgreSQL進行操作
 
+[PostgreSQL](https://github.com/DashingDigit001/WikiPage/wiki/node---google-cloud-translation-api) :  
+nodejs 使用 gcloud translation api 翻譯
+
 
 ## Advanced
 
