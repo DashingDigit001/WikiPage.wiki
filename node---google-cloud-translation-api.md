@@ -20,9 +20,9 @@
 
 7. 專案下建立 index.js
    
-   ```java
-   const { TranslationServiceClient } = require('@google-cloud/translate'); const translationClient = new TranslationServiceClient();
-   
+   ```javascript
+   const { TranslationServiceClient } = require('@google-cloud/translate'); 
+   const translationClient = new TranslationServiceClient();   
    const projectId = 'fluent-webbing-366003';
    const location = 'global';
    const text = 'hello world';
@@ -50,6 +50,6 @@
 
 8. 執行程式
 
-```bash
-node index        
-```
+   ```bash
+   node index        
+   ```
