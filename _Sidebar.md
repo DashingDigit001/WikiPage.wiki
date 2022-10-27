@@ -23,7 +23,7 @@
 ### [Bootstrap](https://github.com/DashingDigit001/WikiPage/wiki/Bootstrap)
 ### [Flutter](https://github.com/DashingDigit001/WikiPage/wiki/Flutter)
 ### [Nuxt](https://github.com/DashingDigit001/WikiPage/wiki/Nuxt)
-### [Angi](https://github.com/DashingDigit001/WikiPage/wiki/Angular)
+### [Angular](https://github.com/DashingDigit001/WikiPage/wiki/Angular)
 ### [Electron](https://github.com/DashingDigit001/WikiPage/wiki/Electron)
 
 ## 觀念
